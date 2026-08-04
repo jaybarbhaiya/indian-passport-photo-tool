@@ -63,7 +63,13 @@ npm run dev
 ```
 Open your web browser at: `http://localhost:1420`
 
-### 3. Build Static Web Production Bundle
+### 3. Run Desktop Application (Tauri)
+To run the application natively as a desktop app using Tauri:
+```bash
+npm run tauri dev
+```
+
+### 4. Build Static Web Production Bundle
 Builds optimized static HTML, CSS, and JavaScript assets inside the `dist/` directory ready for deployment on GitHub Pages, Vercel, or Netlify:
 ```bash
 npm run build
@@ -79,6 +85,10 @@ indian-passport-photo-tool/
 ├── package.json                    # NPM dependencies & scripts
 ├── tsconfig.json                   # TypeScript configuration
 ├── vite.config.ts                  # Vite build server config
+├── src-tauri/                      # Tauri Rust Backend & Config
+│   ├── tauri.conf.json             # Tauri V2 configuration
+│   ├── Cargo.toml                  # Rust dependencies
+│   └── src/                        # Rust backend source
 ├── src/                            # React / TypeScript Frontend
 │   ├── App.tsx                     # Main layout dashboard
 │   ├── index.css                   # Vanilla CSS utility design tokens
