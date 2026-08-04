@@ -20,7 +20,7 @@ jobs:
       - name: Install rustfmt
         run: rustup component add rustfmt
       - name: Check formatting
-        run: cargo fmt --all -- --check
+        run: cd src-tauri && cargo fmt --all -- --check
 
   cargo-check:
     name: Cargo check
@@ -43,4 +43,4 @@ jobs:
           key: ${{ runner.os }}-cargo-${{ hashFiles('**/Cargo.lock') }}
           restore-keys: ${{ runner.os }}-cargo-
       - name: Cargo check
-        run: cargo check --all --workspace --locked
+        run: cd src-tauri && cargo check --locked
